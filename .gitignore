@@ -1,0 +1,17 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Ignore large datasets in the raw/external folders so you don't overload GitHub 
+# (You can remove these lines later if your CSV is small and you WANT to upload it)
+# data/raw/*.csv
+# data/external/*.csv
